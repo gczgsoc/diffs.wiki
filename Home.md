@@ -19,7 +19,7 @@ issues: slow, needs to support transfer cancellation, more fine-grained handle e
 1. FIOASYNC support
 
 # Weeks
-June 28 - start support for bulk transfers and make test program  
+June 28 - support async bulk transfer reads and make test program  
 July 5 - finish async bulk transfers  
 July 12 - finish support for interrupt transfers  
 July 19 - finish support for isochronous transfers in ugen device  
