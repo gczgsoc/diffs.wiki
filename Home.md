@@ -2,9 +2,15 @@
 ## async control transfers - working ##
 issues: slow, needs to support transfer cancellation, more fine-grained handle errors
 ## async bulk transfers ##
-1. modify ugen to support submitting transfers to bulk endpoints asynchronously  
-2. modify obsd_backend to do synchronous transfers using asynchronous ioctl  
-3. modify obsd_handle_events to poll bulk endpoints for completed transfers
+### modify ugen to support submitting transfers to bulk endpoints asynchronously ###
+1. add USB_ASYNC_SUBMIT ioctl to submit bulk transfers asynchronously
+2. add USB_ASYNC_COMPLETE ioctl to get completed transfers
+3. modify ugenpoll to notify completed transfers exist
+4. add_pollfd in libusb for endpoints that are accessed
+5. modify handle events to poll endpoint handles
+
+### modify obsd_backend to do synchronous transfers using asynchronous ioctl ###
+### modify obsd_handle_events to poll bulk endpoints for completed transfers ###
 
 ## async interrupt transfers ##
 ## async isochronous transfers ##
