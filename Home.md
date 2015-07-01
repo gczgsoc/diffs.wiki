@@ -3,10 +3,9 @@
 issues: needs to support transfer cancellation, more fine-grained handle errors
 ## async bulk transfers ##
 ### modify ugen to support submitting transfers to bulk endpoints asynchronously ###
-1. get working port utilizing libusb1-20 to test bulk transfers
-2. modify ugenpoll to notify completed transfers exist
 3. add_pollfd in libusb for endpoints that are accessed
 4. modify handle events to poll endpoint handles
+5. signal completion when all continuations are completed
 
 ### modify obsd_backend to do synchronous transfers using asynchronous ioctl ###
 ### modify obsd_handle_events to poll bulk endpoints for completed transfers ###
@@ -15,6 +14,8 @@ issues: needs to support transfer cancellation, more fine-grained handle errors
 ## async isochronous transfers ##
 ## optimizations ##
 1. FIOASYNC support
+## miscilaneous ##
+1. add TIMEOUT field to urb to make SETTIMEOUT ioctl redundant
 
 # Weeks
 June 28 - support async bulk transfer reads and make test program  
