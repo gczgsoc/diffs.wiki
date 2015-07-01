@@ -14,6 +14,7 @@ issues: needs to support transfer cancellation, more fine-grained handle errors
 ## async isochronous transfers ##
 ## optimizations ##
 1. FIOASYNC support
+
 ## miscilaneous ##
 1. add TIMEOUT field to urb to make SETTIMEOUT ioctl redundant
 
