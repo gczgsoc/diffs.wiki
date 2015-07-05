@@ -5,7 +5,8 @@ issues: needs to support transfer cancellation, more fine-grained handle errors
 ### modify obsd_handle_events to poll bulk endpoints for completed transfers ###
 3. add_pollfd in libusb for endpoints that are accessed
 4. modify handle events to poll endpoint handles
-5. signal completion when all continuations are completed
+5. signal completion
+4. support bulk writes
 
 ## async interrupt transfers ##
 ## async isochronous transfers ##
@@ -15,8 +16,7 @@ issues: needs to support transfer cancellation, more fine-grained handle errors
 ## miscilaneous ##
 1. add TIMEOUT field to urb to make SETTIMEOUT ioctl redundant
 
-# Weeks
-June 28 - support async bulk transfer reads and make test program  
+# Weeks 
 July 5 - finish async bulk transfers  
 July 12 - finish support for interrupt transfers  
 July 19 - finish support for isochronous transfers in ugen device  
