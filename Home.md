@@ -3,10 +3,9 @@
 issues: needs to support transfer cancellation, more fine-grained handle errors
 ## async bulk transfers ##
 ### modify obsd_handle_events to poll bulk endpoints for completed transfers ###
-3. add_pollfd in libusb for endpoints that are accessed
-4. modify handle events to poll endpoint handles
-5. signal completion
-4. support bulk writes
+1. support bulk writes
+2. implement more robust error handling
+3. give endpoints seperate completed queues
 
 ## async interrupt transfers ##
 ## async isochronous transfers ##
