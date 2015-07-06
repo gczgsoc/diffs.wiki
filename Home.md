@@ -1,12 +1,10 @@
 # Roadmap #
 ## async control transfers - working ##
 issues: needs to support transfer cancellation, more fine-grained handle errors
-## async bulk transfers ##
-### modify obsd_handle_events to poll bulk endpoints for completed transfers ###
-1. support bulk writes
-2. implement more robust error handling
-3. give endpoints seperate completed queues
-
+## async bulk transfers - reads working##
+### support bulk writes ###
+### support transfer cancellation ###
+### give endpoints separate completed queues ###
 ## async interrupt transfers ##
 ## async isochronous transfers ##
 ## optimizations ##
