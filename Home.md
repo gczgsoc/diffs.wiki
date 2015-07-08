@@ -1,12 +1,9 @@
 # Roadmap #
 ## async control transfers - working ##
-issues: needs to support transfer cancellation, more fine-grained handle errors
-## async bulk transfers - reads working##
-### support bulk writes ###
+issues: needs to support transfer cancellation, more fine-grained handle errors, add to usb(4), make regression tests, find adb error, test gphoto
+## async bulk transfers ##
 ### support transfer cancellation ###
-### give endpoints separate completed queues ###
 ## async interrupt transfers ##
-## async isochronous transfers ##
 ## optimizations ##
 1. FIOASYNC support
 
