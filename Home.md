@@ -1,7 +1,6 @@
 # Roadmap #
 ## ugen ##
 ### async control transfers ###
-1. make sure added pollfds are removed
 1. pass USB_SHORT_XFER_OK flag if libusb has not set LIBUSB_TRANSFER_SHORT_NOT_OK
 2. set timeout passed from ctl_urb
 2. add regression tests
