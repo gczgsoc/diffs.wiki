@@ -1,16 +1,11 @@
 # Roadmap #
 ## ugen ##
 ### async control transfers ###
-1. pass USB_SHORT_XFER_OK flag if libusb has not set LIBUSB_TRANSFER_SHORT_NOT_OK
-2. set timeout passed from ctl_urb
 2. add regression tests
 3. support transfer cancellation
 
 ### async bulk transfers ###
-1. do not set USBD_SHORT_XFER_OK
-2. if LIBUSB_TRANSFER_ADD_ZERO_PACKET is set then add USBD_FORCE_SHORT_XFER to last xfer submitted
-3. merge USB_ASYNC_SUBMIT with USB_DO_REQUEST and rename USB_URB_SUBMIT
-4. merge USB_ASYNC_COMPLETE with USB_GET_COMPLETE and rename USB_URB_COMPLETE
+1. test with gphoto and adb
 
 ### async interrupt transfers ###
 ### misc ###
@@ -19,23 +14,28 @@
 3. regession tests
 4. adb doesn't work
 5. test gphoto
+6. gphoto --summary doesn't work (didn't work with libusb1.0.9 either)
 
 ## usb ##
 ### async control transfers ###
-1. copy USB_DO_REQUEST code from ugen
-2. copy USB_GET_COMPLETED code from ugen with capability to sleep for urbs
+1. copy USB_DO_REQUEST and USB_GET_COMPLETED code from ugen
+2. implement poll(2) (list for all submitted transfers on the bus, multiple devices per bus)
 3. test lsusb -v
 
 ## other ##
 1. FIOASYNC support
-1. add TIMEOUT field to urb to make SETTIMEOUT ioctl redundant
 
-# Weeks   
-July 5 - consolidate and polish asynchronous control code and add regression tests  
-July 12 - add asynchronous control submission to usb(4) and get adb working  
-July 19 - finish bulk and interrupt support for ugen(4) and add regression tests  
-July 26 - update rtl_sdr port  
-August 2 -   
-August 9 -   
+## rtl-sdr ##
+1. fix bus error on close
+1. test rtl_tcp etc
+2. test with libusb1.0.9
+3. send to maintainer
+
+# Weeks    
+July 12 - fix rtl_sdr port and send to maintainer and test gphoto  
+July 19 - fix whatever causes adb to fail and add interrupt support/cancellation support for ugen(4) and add regression tests  
+July 26 - see why DO_REQUEST fails then add async control support to usb(4) and test with lsusb  
+August 2 - add bulk and interrupt support and regression tests for usb(4)  
+August 9 - clean up code, add FIOASYNC support  
 August 16 -   
 August 23 -   
