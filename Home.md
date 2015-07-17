@@ -6,8 +6,14 @@
 
 ### async bulk transfers ###
 1. test with gphoto and adb
+2. add regression tests
 
 ### async interrupt transfers ###
+1. look up what they are
+1. support submission
+2. support completion
+1. add regression tests
+
 ### misc ###
 1. transfer cancellation
 2. transfer error handling
