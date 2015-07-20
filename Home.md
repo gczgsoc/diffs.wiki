@@ -39,7 +39,7 @@
 3. send to maintainer
 
 # Weeks    
-July 19 - add cancellation support for ugen(4) and retest rtl_sdr, fix whatever causes adb to fail and add interrupt support for ugen(4) and add regression tests and implement poll for usb(4) 
+July 19 - add cancellation support for ugen(4) and retest rtl_sdr, fix whatever causes adb to fail and add interrupt support for ugen(4) and add regression tests and implement poll for usb(4)  
 July 26 - add async control support to usb(4) and test with lsusb  
 August 2 - add bulk and interrupt support and regression tests for usb(4)  
 August 9 - clean up code, add FIOASYNC support  
