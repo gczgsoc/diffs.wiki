@@ -39,10 +39,9 @@
 3. send to maintainer
 
 # Weeks    
-July 12 - fix rtl_sdr port and send to maintainer and test gphoto  
-July 19 - fix whatever causes adb to fail and add interrupt support/cancellation support for ugen(4) and add regression tests  
-July 26 - see why DO_REQUEST fails then add async control support to usb(4) and test with lsusb  
+July 19 - add cancellation support for ugen(4) and retest rtl_sdr, fix whatever causes adb to fail and add interrupt support for ugen(4) and add regression tests and implement poll for usb(4) 
+July 26 - add async control support to usb(4) and test with lsusb  
 August 2 - add bulk and interrupt support and regression tests for usb(4)  
 August 9 - clean up code, add FIOASYNC support  
-August 16 -   
+August 16 - Write documentation for new IOCTLs  
 August 23 -   
