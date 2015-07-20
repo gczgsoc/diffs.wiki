@@ -30,6 +30,7 @@
 
 ## other ##
 1. FIOASYNC support
+2. support debug descriptors and device qualifiers
 
 ## rtl-sdr ##
 1. fix bus error on close
