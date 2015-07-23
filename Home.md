@@ -1,14 +1,14 @@
-# Roadmap #
+# TODO #
 ## ugen ##
-### async control transfers ###
+### control transfers ###
 2. add regression tests
 3. support transfer cancellation
 
-### async bulk transfers ###
+### bulk transfers ###
 1. test with gphoto and adb
 2. add regression tests
 
-### async interrupt transfers ###
+### interrupt transfers ###
 1. look up what they are
 1. support submission
 2. support completion
@@ -23,7 +23,7 @@
 6. gphoto --summary doesn't work (didn't work with libusb1.0.9 either)
 
 ## usb ##
-### async control transfers ###
+### control transfers ###
 1. copy USB_DO_REQUEST and USB_GET_COMPLETED code from ugen
 2. implement poll(2) (list for all submitted transfers on the bus, multiple devices per bus)
 3. test lsusb -v
