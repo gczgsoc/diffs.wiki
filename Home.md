@@ -2,6 +2,7 @@
 ## ugen ##
 ### control transfers ###
 2. add regression tests
+3. passing USBD_NO_COPY flag with null buffer causes adb to stop working, passing USBD_NO_COPY flag with a buffer pointer causes kernel panic 
 
 ### bulk transfers ###
 1. test with gphoto and adb
