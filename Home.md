@@ -16,7 +16,6 @@
 ### misc ###
 2. transfer error handling
 3. regession tests
-4. adb doesn't work
 5. test gphoto
 6. gphoto --summary doesn't work (didn't work with libusb1.0.9 either)
 
@@ -42,9 +41,6 @@ for bulk transfers, need a device to talk to.  if it's the tuner dongle, we coul
 1. test rtl_tcp etc
 2. test with libusb1.0.9
 3. send to maintainer
-
-## adb ##
-1. test with just async control and see if still broken
 
 # Weeks # 
 July 26 - add regression tests and implement poll for usb(4), add async control support to usb(4) and test with lsusb  
