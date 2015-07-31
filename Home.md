@@ -18,6 +18,7 @@
 3. regession tests
 5. test gphoto
 6. gphoto --summary doesn't work (didn't work with libusb1.0.9 either)
+7. use USBD_NO_COPY in ugen_do_read and ugen_do_write
 
 ## usb ##
 ### control transfers ###
