@@ -2,12 +2,9 @@
 ## ugen ##
 ### control transfers ###
 2. add regression tests
-3. passing USBD_NO_COPY flag with null buffer causes adb to stop working, passing USBD_NO_COPY flag with a buffer pointer causes kernel panic 
-4. xfer->actlen vs ur->ucr_actlen
 2. transfer error handling
 5. test gphoto
 6. gphoto --summary doesn't work (didn't work with libusb1.0.9 either)
-7. use USBD_NO_COPY in ugen_do_read and ugen_do_write
 
 ## usb ##
 ### control transfers ###
@@ -31,6 +28,6 @@ for bulk transfers, need a device to talk to.  if it's the tuner dongle, we coul
 3. send to maintainer
 
 # Weeks # 
-August 2 - simplify code, merge with current branch, implement poll for usb, make asynchronous, add bulk and interrupt support to ugen  
+August 2 - implement poll for usb, make asynchronous, add bulk and interrupt support to ugen  
 August 9 - clean up code, write regression tests, add FIOASYNC support  
 August 16 - Write documentation for new IOCTLs  
