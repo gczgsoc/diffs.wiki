@@ -28,6 +28,6 @@ for bulk transfers, need a device to talk to.  if it's the tuner dongle, we coul
 3. send to maintainer
 
 # Weeks # 
-August 2 - implement poll for usb, make asynchronous, add bulk and interrupt support to ugen  
+August 2 - add bulk and interrupt support to ugen and usb, prepare diffs for submission to tech  
 August 9 - clean up code, write regression tests, add FIOASYNC support  
 August 16 - Write documentation for new IOCTLs  
