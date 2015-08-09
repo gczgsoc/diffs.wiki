@@ -1,16 +1,17 @@
 # TODO #
 ## ugen ##
 ### control transfers ###
+1. use usbd_open_pipe to send bulk transfers
+2. close the opened pipe when the control endpoint is closed
 2. add regression tests
 2. transfer error handling
 5. test gphoto
 6. gphoto --summary doesn't work (didn't work with libusb1.0.9 either)
 
 ## usb ##
-### control transfers ###
-1. copy USB_DO_REQUEST and USB_GET_COMPLETED code from ugen
-2. implement poll(2) (list for all submitted transfers on the bus, multiple devices per bus)
-3. test lsusb -v
+1. add setconfig and altsetting ioctls
+2. use usbd_open_pipe to send bulk transfers
+3. use usbd_close_pipe to close the pipe
 
 ## other ##
 1. FIOASYNC support
@@ -27,7 +28,7 @@ for bulk transfers, need a device to talk to.  if it's the tuner dongle, we coul
 2. test with libusb1.0.9
 3. send to maintainer
 
-# Weeks # 
+# Weeks #
 August 2 - add bulk and interrupt support to ugen and usb, prepare diffs for submission to tech  
 August 9 - clean up code, write regression tests, add FIOASYNC support  
 August 16 - Write documentation for new IOCTLs  
