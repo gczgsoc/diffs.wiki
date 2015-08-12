@@ -1,8 +1,6 @@
 # TODO #
 ## ugen ##
 ### control transfers ###
-1. use usbd_open_pipe to send bulk transfers
-2. close the opened pipe when the control endpoint is closed
 2. add regression tests
 2. transfer error handling
 5. test gphoto
@@ -12,6 +10,8 @@
 1. add setconfig and altsetting ioctls
 2. use usbd_open_pipe to send bulk transfers
 3. use usbd_close_pipe to close the pipe
+4. support canceling transfers
+5. make libusb interact only with usb.c
 
 ## other ##
 1. FIOASYNC support
