@@ -30,5 +30,5 @@ for bulk transfers, need a device to talk to.  if it's the tuner dongle, we coul
 3. send to maintainer latest version
 
 # Weeks #
-August 9 - support control cancelation in usb, clean up code, write regression tests, add FIOASYNC support  
-August 16 - Write documentation for new IOCTLs  
+August 9 - support control cancelation in usb, clean up code, write regression tests  
+August 16 - Write documentation for new IOCTLs, submit diffs to tech, submit port diffs to maintainers  
