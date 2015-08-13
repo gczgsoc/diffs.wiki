@@ -24,11 +24,11 @@ could send control transfers to get descriptors and print them
 for bulk transfers, need a device to talk to.  if it's the tuner dongle, we could copy the code from rtl-sdr and see if things play right  
 
 ## rtl-sdr ##
-1. test rtl_tcp etc
-2. test with libusb1.0.9
-3. send to maintainer
+1. try the 2013 version in tree and see if threads okay
+1. try to get my patched version of 2013 to work
+1. test rtl_tcp etc in latest version
+3. send to maintainer latest version
 
 # Weeks #
-August 2 - add bulk and interrupt support to ugen and usb, prepare diffs for submission to tech  
-August 9 - clean up code, write regression tests, add FIOASYNC support  
+August 9 - support control cancelation in usb, clean up code, write regression tests, add FIOASYNC support  
 August 16 - Write documentation for new IOCTLs  
